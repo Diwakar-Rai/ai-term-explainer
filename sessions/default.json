@@ -1,0 +1,19 @@
+{
+  "session_id": "default",
+  "saved_at": "2026-06-02T15:29:16.824848",
+  "message_count": 3,
+  "history": [
+    {
+      "role": "assistant",
+      "content": "Explained tokens:Tokens are the smallest chunks of text a language model understands."
+    },
+    {
+      "role": "assistant",
+      "content": "Explained RAG:RAG is a method that combines retrieved documents with generated responses."
+    },
+    {
+      "role": "assistant",
+      "content": "Explained exit:Exit is a command used to terminate a process or program."
+    }
+  ]
+}

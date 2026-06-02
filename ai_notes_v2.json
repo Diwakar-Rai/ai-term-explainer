@@ -1,0 +1,52 @@
+{
+  "tokens": {
+    "term": "tokens",
+    "simple": "Tokens are the smallest chunks of text a language model understands.",
+    "detail": "In natural language processing, tokens are units of meaning that can vary from whole words to sub-word fragments or even single characters. Models use them to process and understand text input in a way that maximizes the relevance and efficiency of output.",
+    "example": "GPT models break the sentence 'Hello, world!' into tokens like 'Hello' and ', world!'.",
+    "analogy": "Like individual characters in a JSON string, tokens are the basic building blocks that allow a language model to reconstruct and understand larger content.",
+    "related": [
+      "tokenization",
+      "language model",
+      "NLP",
+      "subword"
+    ],
+    "difficulty": "beginner",
+    "looked_up_at": "2026-06-02T15:28:22.458687",
+    "lookup_count": 1
+  },
+  "explain rag": {
+    "term": "RAG",
+    "simple": "RAG is a method that combines retrieved documents with generated responses.",
+    "detail": "RAG stands for Retrieval-Augmented Generation. It's a technique in AI that uses a retrieval system to fetch relevant documents, then a generation model, often like GPT, crafts a response by using information from those documents. This helps produce accurate and contextually enriched answers.",
+    "example": "When you use a chatbot to get customer support, RAG might pull up your past conversations to more accurately respond to your questions.",
+    "analogy": "It's like having a detailed cookbook at your side while writing a new recipe. You pull parts of existing recipes to craft something new.",
+    "related": [
+      "retrieval",
+      "generation",
+      "semantic search",
+      "GPT",
+      "natural language processing"
+    ],
+    "difficulty": "intermediate",
+    "looked_up_at": "2026-06-02T15:29:02.818669",
+    "lookup_count": 1
+  },
+  "exit": {
+    "term": "exit",
+    "simple": "Exit is a command used to terminate a process or program.",
+    "detail": "An exit command is used to end the execution of a program or process. It can be used in terminal environments, scripts, or within code to terminate ongoing operations and return control back to the calling environment, often returning a status code indicating success or failure.",
+    "example": "In a Node.js CLI tool, calling `process.exit(0)` will terminate the program successfully and return control to the operating system.",
+    "analogy": "Exiting a process is like returning a book to the library and leaving the building: the action completes, and you return to your previous state.",
+    "related": [
+      "process",
+      "return statement",
+      "kill",
+      "signal",
+      "exception handling"
+    ],
+    "difficulty": "beginner",
+    "looked_up_at": "2026-06-02T15:29:16.823451",
+    "lookup_count": 1
+  }
+}
